@@ -1,5 +1,7 @@
 
-DEMO https://independent-timers-1cx5xjenf-marijumavas-projects.vercel.app/
+DEMO https://stackblitz.com/~/github.com/MariJumava/independent-timers
+
+https://independent-timers-1cx5xjenf-marijumavas-projects.vercel.app/
 
 
 
